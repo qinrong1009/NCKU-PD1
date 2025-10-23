@@ -1,0 +1,9 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     "/Users/yeqinrong/Desktop/VSCode/實習課/1205/q1"
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _num_to_bit, symObjAddr: 0x0, symBinAddr: 0x100003E50, symSize: 0x80 }
+  - { offsetInCU: 0x4D, offset: 0x4D, size: 0x8, addend: 0x0, symName: _num_to_bit, symObjAddr: 0x0, symBinAddr: 0x100003E50, symSize: 0x80 }
+  - { offsetInCU: 0x9B, offset: 0x9B, size: 0x8, addend: 0x0, symName: _bit_to_num, symObjAddr: 0x80, symBinAddr: 0x100003ED0, symSize: 0x20 }
+  - { offsetInCU: 0xB0, offset: 0xB0, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xA0, symBinAddr: 0x100003EF0, symSize: 0x57 }
+...

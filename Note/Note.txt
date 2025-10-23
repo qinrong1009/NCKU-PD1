@@ -1,0 +1,51 @@
+PD1 Final
+
+main預設的參數
+int main (int argc, char *argv[] )
+
+%系列
+%lf   double
+%d   int
+%f    float
+%lld  long long 
+%s    string
+
+include
+#include <stdio.h>
+#include <stdlib.h>
+#include<string.h> //字串函式
+#include<ctype.h> // upper lower
+
+Static 靜態宣告
+當變數初始化時，數值變數會初始化為0
+字串會初始化為零字串(「」) 
+而固定長度字串則會填入零
+只宣告一次
+
+字串
+char str[4] = {};
+strcpy(str2, str1) // 用後面的把前面覆寫掉
+strlen(str) // 字串長度
+toupper(str) tolower(str) // 變大小寫
+strcmp(str1,str2) // 比較兩個字串（比ASCII CODE) 一樣回傳0
+printf(“%d” , ’ A ‘ )可以知道字母的ASCII CODE （大小寫不一樣）
+
+函數傳遞變數（指標）
+若變數本身就是指標，只需fun(mp)，反之則需fun(&mp)
+接收處用變數的型態接，如果傳&mp則在加一顆*
+
+函式的函式變數
+Hw10
+typedef int F(int a, int b)
+Int func(int a, F f){}
+func(a, f(a, b) )
+
+開終端機
+- [ ] windows指令：powershell
+- [ ] 找Terminal按new terminal
+- [ ] command + shift + ~
+
+Void * 泛型
+不能直接用，要先宣告
+void *ptr = &a;
+printf("%d\n", *(int *)ptr); 
